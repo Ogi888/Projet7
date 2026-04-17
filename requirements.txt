@@ -1,1 +1,3 @@
+matplotlib>=3.7
 pyserial>=3.5
+tkintermapview>=1.29   # optional – online OSM tile map (requires internet + tkinter)
